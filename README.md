@@ -25,7 +25,7 @@
   <br/>最近在研究 AI 应用、大模型 Agent 和自动化。
 - 🌱 Always learning: computer vision, embedded systems (ESP32), and desktop apps.
   <br/>持续学习中：计算机视觉、嵌入式（ESP32）、桌面应用。
-- 📫 Reach me at **403dreamstudio@gmail.com**
+- 📫 Reach me at **chinlihang29@gmail.com**
   <br/>欢迎邮件联系我！
 
 ---
